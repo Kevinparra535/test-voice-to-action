@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "test-voice-to-action",
+    "slug": "test-voice-to-action",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A1628"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kevin.testvoicetoaction"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A1628"
+      },
+      "package": "com.kevin.testvoicetoaction"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-asset",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Permitir acceso al micrófono para comandos de voz",
+          "speechRecognitionPermission": "Permitir reconocimiento de voz para operar la app"
+        }
+      ]
+    ]
+  }
+}
