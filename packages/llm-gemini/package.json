@@ -1,0 +1,34 @@
+{
+  "name": "@rn-voice-a11y/llm-gemini",
+  "version": "0.1.0",
+  "description": "Gemini Nano on-device LLM adapter for @rn-voice-a11y",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "jest",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.72",
+    "@rn-voice-a11y/core": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "tsup": "^8.4.0",
+    "@rn-voice-a11y/core": "workspace:*",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,1 @@
+export { WebViewVoiceAdapter } from './WebViewVoiceAdapter';

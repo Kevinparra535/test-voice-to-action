@@ -1,0 +1,40 @@
+{
+  "name": "@rn-voice-a11y/llm-llama",
+  "version": "0.1.0",
+  "description": "LLM adapter for rn-voice-a11y using llama.rn (Phi-3, Llama 3.2)",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "react-native": "./src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "src"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "clean": "rm -rf dist"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.72.0",
+    "@rn-voice-a11y/core": "workspace:*",
+    "llama.rn": ">=0.3.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "tsup": "^8.4.0",
+    "@rn-voice-a11y/core": "workspace:*",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0"
+  },
+  "publishConfig": { "access": "public" },
+  "license": "MIT"
+}
